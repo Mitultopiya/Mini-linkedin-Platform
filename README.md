@@ -2,10 +2,6 @@
 
 A modern, full-stack social networking platform built with Next.js, React, Firebase, MongoDB, and Express.js. This application provides essential LinkedIn-like features including user authentication, profile management, and a social feed for sharing posts.
 
-## 🌟 Live Demo
-
-Experience the platform: [Mini-Linkedin-Platform](https://mini-linkedin-platform.vercel.app/)
-
 ## 📸 Screenshots
 
 ### Homepage & Landing
@@ -356,15 +352,3 @@ mini-linkedin-platform/
 ## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 🙏 Acknowledgments
-
-- Next.js team for the amazing framework
-- Tailwind CSS for the utility-first CSS framework
-- Shadcn for the beautiful UI components
-- Firebase for authentication services
-- MongoDB for the database solution
-
----
-
-**Happy coding! 🚀**
